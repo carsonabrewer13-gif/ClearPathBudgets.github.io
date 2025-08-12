@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Card.co | Budgeting Made Simple</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+    header, footer { background: #003366; color: white; padding: 1em 2em; }
+    nav a { color: white; margin: 0 1em; text-decoration: none; }
+    .cta-button { background: #f90; color: black; padding: 0.7em 1.5em; border: none; cursor: pointer; }
+    .hero { background: #eee; padding: 4em 2em; text-align: center; }
+    section { padding: 2em; max-width: 900px; margin: auto; }
+    .features, .pricing, .testimonials, .faq { margin-top: 2em; }
+    .pricing table { width: 100%; border-collapse: collapse; }
+    .pricing th, .pricing td { border: 1px solid #ccc; padding: 1em; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <h1>Card.co</h1>
+      <nav>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cta-button">Get Started</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Take Control of Your Finances with Smart, Easy Budgets</h2>
+    <p>Personalized budgeting tools and expert help — all in one place.</p>
+    <button class="cta-button">Create Your Budget Now</button>
+    <button style="margin-left:1em;">Learn More</button>
+  </section>
+
+  <section id="how-it-works">
+    <h3>How It Works</h3>
+    <ol>
+      <li>Input Your Income & Expenses</li>
+      <li>Get a Custom Budget Plan</li>
+      <li>Track Progress & Adjust Easily</li>
+    </ol>
+  </section>
+
+  <section class="features">
+    <h3>Features</h3>
+    <ul>
+      <li>Easy-to-Use Dashboard</li>
+      <li>Custom Budget Templates</li>
+      <li>Expert Support</li>
+      <li>Secure & Private</li>
+    </ul>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <h3>Pricing</h3>
+    <table>
+      <tr><th>Plan</th><th>Price</th><th>Features</th></tr>
+      <tr><td>Basic</td><td>Free</td><td>Create 1 budget, Basic dashboard</td></tr>
+      <tr><td>Pro</td><td>$9.99/mo</td><td>Unlimited budgets, Priority support</td></tr>
+      <tr><td>Premium</td><td>$19.99/mo</td><td>All features + personalized coaching</td></tr>
+    </table>
+  </section>
+
+  <section class="testimonials">
+    <h3>What Our Users Say</h3>
+    <blockquote>“Using Card.co helped me save $500 a month!” – Sarah K.</blockquote>
+    <blockquote>“Finally, a budgeting tool that’s easy to stick with.” – Jason L.</blockquote>
+  </section>
+
+  <section id="faq" class="faq">
+    <h3>FAQ</h3>
+    <dl>
+      <dt>How secure is my data?</dt>
+      <dd>We use industry-standard encryption and never share your information.</dd>
+      <dt>Can I cancel anytime?</dt>
+      <dd>Yes, you can cancel your subscription at any time without penalty.</dd>
+      <dt>Do you offer budget reviews?</dt>
+      <dd>Yes, premium members get personalized budget coaching.</dd>
+    </dl>
+  </section>
+
+  <footer id="contact">
+    <p>© 2025 Card.co | <a href="#" style="color:white;">Privacy Policy</a> | <a href="#" style="color:white;">Terms of Service</a></p>
+    <p>Follow us on 
+      <a href="#" style="color:white;">Facebook</a>, 
+      <a href="#" style="color:white;">Twitter</a>, 
+      <a href="#" style="color:white;">Instagram</a>
+    </p>
+    <form>
+      <label for="newsletter-email">Subscribe to our newsletter:</label><br />
+      <input type="email" id="newsletter-email" name="newsletter-email" placeholder="Enter your email" />
+      <button type="submit" class="cta-button">Subscribe</button>
+    </form>
+  </footer>
+</body>
+</html>
